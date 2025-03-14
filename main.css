@@ -1,0 +1,222 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 1288px;
+	width: 100%;
+	margin: 0 auto;
+}
+
+body,
+input {
+	font-family: "Quicksand", sans-serif;
+	background-color: #f5f6fa;
+}
+
+/* HEADER - CABEÇALHO */
+header {
+	padding: 16px;
+	background-color: #000;
+	color: #fff;
+}
+
+header nav li {
+	display: inline;
+	margin-left: 16px;
+	font-size: 18px;
+}
+
+header nav li a {
+	text-decoration: none;
+	color: #fff;
+}
+
+header nav li a:hover {
+	text-decoration: underline;
+}
+
+header .container,
+section .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+/* SECTIONS - SEÇÕES */
+section {
+	padding: 24px 0;
+	color: #000;
+}
+
+section .container {
+	align-items: flex-start;
+}
+
+section h2,
+.articles article {
+	margin-bottom: 16px;
+}
+
+section p {
+	margin-bottom: 8px;
+}
+
+section h3 {
+	margin-bottom: 16px;
+}
+
+section h2 {
+	font-size: 32px;
+}
+
+.game-front {
+	margin-right: 32px;
+	height: 300px;
+}
+
+.brands-list img {
+	height: 50px;
+}
+
+.brands-list li {
+	display: inline;
+	margin-right: 8px;
+}
+
+.articles {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+.articles article img {
+	width: 100%;
+}
+
+.articles article {
+	width: 30%;
+}
+
+.articles article h3 {
+	margin-top: 8px;
+	margin-bottom: 8px;
+	font-size: 24px;
+}
+
+#characters .container {
+	display: block;
+}
+
+#download {
+	background-image: url("./images/fundo.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	height: 100vh;
+}
+
+#download .container {
+	margin-top: 50vh;
+	justify-content: center;
+	align-items: center;
+}
+
+#download button {
+	background-color: #ffbf00;
+	color: #fff;
+	padding: 25px 50px;
+	font-size: 30px;
+	border: none;
+	border-radius: 15px;
+	cursor: pointer;
+}
+
+#download button:hover {
+	background-color: #ffca4b;
+}
+
+.social-links img {
+	height: 50px;
+}
+
+.social-links li {
+	display: inline;
+	margin-right: 8px;
+}
+
+.social-links li a {
+	text-decoration: none;
+}
+
+#news .container {
+	display: block;
+}
+
+.news-methods {
+	display: flex;
+	justify-content: space-between;
+}
+
+form input,
+form button {
+	display: block;
+	width: 320px;
+	margin-bottom: 8px;
+	padding: 8px;
+}
+
+form button {
+	background-color: #000;
+	color: #fff;
+	cursor: pointer;
+	border: none;
+	border-radius: 5px;
+}
+
+form button:hover {
+	background-color: #252525;
+}
+
+footer {
+	background-color: #000;
+	color: #fff;
+	padding: 16px 0;
+}
+
+footer .container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@media (max-width: 600px) {
+	.container,
+	.articles article,
+	form input,
+	form button {
+		width: 100%;
+	}
+
+	section .container,
+	header .container,
+	.news-methods,
+	header nav li {
+		display: block;
+	}
+
+	.game-front {
+		width: 100%;
+		margin: auto;
+	}
+
+	#news .container {
+		width: 90%;
+	}
+
+	#download .container {
+		display: flex;
+		margin-right: 50vw;
+	}
+}
